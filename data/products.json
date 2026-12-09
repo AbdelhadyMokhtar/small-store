@@ -1,0 +1,5 @@
+[
+  {"id":1,"name":"منتج تجريبي ١","price":150,"description":"غيّر الاسم والسعر من ملف products.json"},
+  {"id":2,"name":"منتج تجريبي ٢","price":220,"description":"وصف قصير للمنتج"},
+  {"id":3,"name":"منتج تجريبي ٣","price":95,"description":"وصف قصير للمنتج"}
+]
