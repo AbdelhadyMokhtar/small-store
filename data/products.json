@@ -1,5 +1,5 @@
 [
-  {"id":1,"name":"منتج تجريبي ١","price":150,"description":"غيّر الاسم والسعر من ملف products.json"},
-  {"id":2,"name":"منتج تجريبي ٢","price":220,"description":"وصف قصير للمنتج"},
-  {"id":3,"name":"منتج تجريبي ٣","price":95,"description":"وصف قصير للمنتج"}
+  {"id":1,"name":"عصير ١","price":50,"description":"غيّر الاسم والسعر من ملف products.json"},
+  {"id":2,"name":"حلاوه ٢","price":250,"description":"وصف قصير للمنتج"},
+  {"id":3,"name":"كتاب ٣","price":300,"description":"وصف قصير للمنتج"}
 ]
