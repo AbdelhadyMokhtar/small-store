@@ -11,3 +11,15 @@ body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:var(
 .price{color:var(--main);font-weight:bold}
 button{background:var(--main);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;font:inherit}
 footer{text-align:center;padding:30px;color:#64748b}
+
+```
+/* السلة */
+.cart{max-width:1000px;margin:0 auto;padding:0 20px 20px}
+.cart h2{margin:0 0 10px}
+.cart ul{list-style:none;padding:0;margin:0}
+.cart li{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border-radius:8px;padding:10px 14px;margin-bottom:8px;box-shadow:0 1px 4px #0002}
+.cart li span:first-child{flex:1}
+.cart li.empty{justify-content:center;color:#64748b}
+.cart button.del{background:#dc2626;padding:4px 12px}
+#cart-total{text-align:center;font-weight:bold;color:var(--main)}
+```
