@@ -1,6 +1,8 @@
 // المرحلة ١: بنحمّل المنتجات من JSON، وبنحفظ السلة في المتصفح.
 const grid = document.getElementById('products');
 const cartCount = document.getElementById('cart-count');
+const cartItems = document.getElementById('cart-items');
+const cartTotal = document.getElementById('cart-total');
 
 const CART_KEY = 'small-store-cart';
 let allProducts = [];
@@ -22,8 +24,25 @@ function addToCart(id) {
   renderCart();
 }
 
+// بترسم السلة كلها من جديد: العدد في الهيدر، وقايمة المنتجات، والإجمالي
 function renderCart() {
-  cartCount.textContent = getCart().length;
+  const cart = getCart();
+  cartCount.textContent = cart.length;
+
+  if (cart.length === 0) {
+    cartItems.innerHTML = '<li class="empty">السلة فاضية</li>';
+    cartTotal.textContent = 'الإجمالي: 0 ج.م';
+    return;
+  }
+
+  let total = 0;
+  cartItems.innerHTML = cart.map(id => {
+    const p = allProducts.find(x => x.id === id);
+    if (!p) return ''; // المنتج اتشال من products.json
+    total = total + p.price;
+    return `<li><span>${p.name}</span><span>${p.price} ج.م</span></li>`;
+  }).join('');
+  cartTotal.textContent = `الإجمالي: ${total} ج.م`;
 }
 
 async function loadProducts() {
