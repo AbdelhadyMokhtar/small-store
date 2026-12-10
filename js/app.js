@@ -1,6 +1,3 @@
-دلوقتي دوس مطوّل على الكود اللي جاي واختار Copy:
-
-```
 // المرحلة ١: بنحمّل المنتجات من JSON، وبنحفظ السلة في المتصفح.
 const grid = document.getElementById('products');
 const cartCount = document.getElementById('cart-count');
@@ -47,4 +44,3 @@ async function loadProducts() {
   }
 }
 loadProducts();
-```
