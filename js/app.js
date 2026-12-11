@@ -24,6 +24,12 @@ function addToCart(id) {
   renderCart();
 }
 
+function removeFromCart(id) {
+  const cart = getCart().filter(x => x !== id);
+  saveCart(cart);
+  renderCart();
+}
+
 // بترسم السلة كلها من جديد: العدد في الهيدر، وقايمة المنتجات، والإجمالي
 function renderCart() {
   const cart = getCart();
@@ -40,7 +46,7 @@ function renderCart() {
     const p = allProducts.find(x => x.id === id);
     if (!p) return ''; // المنتج اتشال من products.json
     total = total + p.price;
-    return `<li><span>${p.name}</span><span>${p.price} ج.م</span></li>`;
+    return `<li><span>${p.name}</span><span>${p.price} ج.م</span><button class="del" onclick="removeFromCart(${p.id})">حذف</button></li>`;
   }).join('');
   cartTotal.textContent = `الإجمالي: ${total} ج.م`;
 }
